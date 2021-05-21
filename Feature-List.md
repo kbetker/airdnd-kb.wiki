@@ -13,10 +13,12 @@ AirDnD is an online marketplace for lodging, vacation rentals, and tourist activ
 * Users can delete/edit bookings
 
 ## 3. Reviews
-* Users can add comments and rating for reviews
+* Users can add comments and ratings for reviews
 * Users can edit/delete their reviews
 
-## 4. Spots
+### 4. Spots
 * Only hosts can create new spots
 * Only hosts can edit/delete their spots
+
+
 
