@@ -1,6 +1,6 @@
 # MVP List
 
-AirDnD is an online marketplace for lodging, vacation rentals, and tourist activities all across Faerun as well as a few locations on other planes of existence. 
+AirDnD is an online marketplace for lodging, vacation rentals, and tourist activities all across Faerun as well as a few locations on other planes of existence.
 
 ***
 
@@ -28,13 +28,14 @@ AirDnD is an online marketplace for lodging, vacation rentals, and tourist activ
 
 ***
 
-## Spots search and functionality
-* 1. Locations shall show on map
-* 2. Locations shall be pinned to map by Host when creating spots
-* 3. Locations shall be searched by proximity of location
+## 1. Spots search and functionality
+* Locations shall show on map
+* Locations shall be pinned to map by Host when creating spots
+* Locations shall be searched by proximity of location
 
-## User/Host profiles
-* 1. Users/Hosts will have a profile page
+## 2. User/Host profiles
+* Users/hosts shall have a profile page
 
-## Messaging
-* Users 
+## 3. Messaging
+* Users will be able to message other users/hosts
+* Users will be able to delete messages
