@@ -8,7 +8,7 @@ AirDnD is an online marketplace for lodging, vacation rentals, and tourist activ
 ## 1. New account creation
 * Users can sign up for an account
 * Users can use demo login before signing up
-* Users can add reviews or book spots without signing in
+* Users cannot add reviews or book spots without signing in
 * Users cannot delete comments without signing in
 
 ## 2. Bookings
