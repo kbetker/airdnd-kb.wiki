@@ -6,36 +6,36 @@ AirDnD is an online marketplace for lodging, vacation rentals, and tourist activ
 
 
 ## 1. New account creation
-* Users shall be able to sign up
-* Users shall be allowed to use demo login before signing up
-* Users shall not add reviews or book spots without signing in
-* Users shall not delete comments without signing in
+* Users can sign up for an account
+* Users can use demo login before signing up
+* Users can add reviews or book spots without signing in
+* Users cannot delete comments without signing in
 
 ## 2. Bookings
-* Users shall book spots with start/end date, number of guests, and if bringing familiars(pets)
-* Users shall delete/edit bookings
+* Registered users can book spots with start/end date, number of guests, and if bringing familiars(pets)
+* Registered users can delete/edit bookings
 
 ## 3. Reviews
-* Users shall add comments and ratings for reviews
-* Users shall edit/delete their reviews
+* Registered users can add comments and ratings for reviews
+* Registered users can edit/delete their reviews
 
 ## 4. Spots
-* Users shall search for spots by keyword or tags
-* Only hosts shall create new spots
-* Only hosts shall edit/delete their spots
+* Users can search for spots by keyword or tags
+* Only hosts can create new spots
+* Only hosts can edit/delete their spots
 
 # Stretch Goals
 
 ***
 
 ## 1. Spots search and functionality
-* Locations shall show on map
-* Locations shall be pinned to map by Host when creating spots
-* Locations shall be searched by proximity of location
+* Spots will show on map
+* Spots can be pinned to map by Host when creating new spots
+* Spots can be searched by proximity of searched location
 
 ## 2. User/Host profiles
-* Users/hosts shall have a profile page
+* Registered users/hosts will have a profile page
 
 ## 3. Messaging
-* Users will be able to message other users/hosts
-* Users will be able to delete messages
+* Registered users can message other users/hosts
+* Registered users can delete messages
