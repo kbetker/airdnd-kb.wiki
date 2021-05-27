@@ -39,3 +39,5 @@ AirDnD is an online marketplace for lodging, vacation rentals, and tourist activ
 ## 3. Messaging
 * Registered users can message other users/hosts
 * Registered users can delete messages
+
+![](http://kevinbetker.com/airdnd/images/schemaAIRDND.jpg)
